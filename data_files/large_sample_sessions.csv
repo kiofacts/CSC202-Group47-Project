@@ -1,0 +1,101 @@
+session_id,player_id,score,skills_mastered,duration
+s1,p8,64.66,['Strategy'],23.25
+s2,p9,76.96,"['Reading', 'Math', 'Science']",35.33
+s3,p7,82.66,"['Reading', 'Logic']",21.99
+s4,p7,89.35,"['Strategy', 'Logic']",56.98
+s5,p7,85.25,['Strategy'],12.75
+s6,p9,69.75,"['Math', 'Memory']",45.42
+s7,p9,52.67,['Memory'],57.61
+s8,p2,81.73,"['Strategy', 'Memory']",41.94
+s9,p5,50.53,"['Strategy', 'Reading', 'Science']",10.26
+s10,p10,51.35,"['Reading', 'Memory']",44.35
+s11,p6,78.35,['Logic'],30.78
+s12,p1,67.04,"['Strategy', 'Memory', 'Math']",11.47
+s13,p2,100.0,['Reading'],13.63
+s14,p5,81.42,['Math'],56.84
+s15,p6,79.93,"['Math', 'Strategy']",46.55
+s16,p2,97.59,"['Math', 'Strategy']",49.28
+s17,p7,77.94,"['Math', 'Science']",27.85
+s18,p3,86.47,"['Reading', 'Math']",34.31
+s19,p9,98.17,['Math'],17.28
+s20,p10,73.37,"['Memory', 'Math']",17.21
+s21,p2,60.59,['Science'],51.94
+s22,p9,78.51,"['Strategy', 'Reading', 'Math']",11.0
+s23,p6,53.48,"['Math', 'Science', 'Logic']",51.62
+s24,p7,93.35,['Math'],55.71
+s25,p1,50.41,"['Strategy', 'Science']",52.46
+s26,p5,76.56,"['Reading', 'Science']",19.61
+s27,p9,71.08,"['Memory', 'Strategy']",16.05
+s28,p7,61.08,"['Math', 'Reading']",37.09
+s29,p2,81.91,"['Memory', 'Math']",30.84
+s30,p8,90.95,"['Math', 'Reading']",36.72
+s31,p10,98.49,"['Logic', 'Math']",22.88
+s32,p4,94.94,['Logic'],10.76
+s33,p7,56.66,"['Science', 'Memory', 'Strategy']",44.1
+s34,p8,59.11,['Math'],39.02
+s35,p8,67.52,['Reading'],28.65
+s36,p3,93.64,['Strategy'],12.7
+s37,p7,85.86,"['Reading', 'Logic']",54.09
+s38,p7,97.34,['Strategy'],16.77
+s39,p1,96.3,"['Math', 'Science', 'Memory']",30.52
+s40,p3,80.89,['Strategy'],10.51
+s41,p5,60.43,"['Science', 'Memory']",55.64
+s42,p8,69.71,"['Science', 'Math', 'Reading']",39.53
+s43,p5,61.82,['Science'],47.93
+s44,p3,53.64,"['Logic', 'Reading', 'Strategy']",40.84
+s45,p2,74.47,"['Science', 'Reading', 'Logic']",28.22
+s46,p2,78.91,['Strategy'],41.8
+s47,p2,89.03,['Reading'],13.38
+s48,p7,59.87,"['Science', 'Logic', 'Math']",35.08
+s49,p6,68.39,"['Math', 'Strategy', 'Science']",31.38
+s50,p7,74.32,"['Science', 'Logic', 'Reading']",42.62
+s51,p6,58.99,['Math'],10.99
+s52,p2,77.8,['Logic'],39.54
+s53,p5,82.61,"['Logic', 'Strategy']",47.41
+s54,p10,88.02,['Memory'],17.36
+s55,p4,51.45,['Reading'],24.57
+s56,p10,77.17,"['Math', 'Science']",35.58
+s57,p2,76.89,"['Reading', 'Memory', 'Math']",16.37
+s58,p1,74.13,['Memory'],32.44
+s59,p6,79.31,"['Logic', 'Strategy', 'Math']",34.41
+s60,p1,88.36,['Memory'],28.43
+s61,p3,99.59,"['Reading', 'Science']",57.22
+s62,p3,95.8,['Strategy'],16.32
+s63,p7,75.23,"['Science', 'Math', 'Reading']",40.44
+s64,p5,65.88,"['Science', 'Logic']",55.6
+s65,p8,97.39,"['Math', 'Memory']",53.89
+s66,p10,61.32,"['Memory', 'Reading']",52.79
+s67,p5,64.64,"['Strategy', 'Reading', 'Logic']",53.72
+s68,p2,58.47,"['Logic', 'Memory', 'Strategy']",21.55
+s69,p9,55.89,"['Memory', 'Logic']",23.06
+s70,p4,90.49,"['Science', 'Reading', 'Memory']",52.93
+s71,p2,97.49,['Math'],35.89
+s72,p1,51.73,['Reading'],14.8
+s73,p9,73.76,"['Logic', 'Memory']",38.42
+s74,p3,83.8,['Science'],26.52
+s75,p5,83.25,"['Reading', 'Math', 'Strategy']",29.63
+s76,p2,83.26,['Logic'],40.21
+s77,p5,61.64,"['Memory', 'Logic']",51.72
+s78,p4,67.68,['Logic'],15.71
+s79,p4,53.66,"['Science', 'Math', 'Logic']",32.18
+s80,p4,74.09,"['Reading', 'Logic']",15.48
+s81,p2,90.38,"['Logic', 'Memory']",31.66
+s82,p10,84.58,"['Science', 'Math', 'Logic']",42.82
+s83,p4,56.87,"['Logic', 'Memory', 'Reading']",51.18
+s84,p10,74.06,['Strategy'],29.26
+s85,p9,71.22,['Memory'],45.32
+s86,p8,93.91,"['Reading', 'Math']",34.04
+s87,p9,77.78,"['Logic', 'Memory', 'Strategy']",14.5
+s88,p9,99.64,"['Memory', 'Science', 'Strategy']",34.74
+s89,p5,86.17,['Logic'],42.58
+s90,p2,68.26,"['Logic', 'Reading', 'Memory']",19.74
+s91,p1,74.08,['Reading'],29.89
+s92,p9,74.07,"['Strategy', 'Math']",55.42
+s93,p8,57.17,"['Math', 'Memory', 'Reading']",54.74
+s94,p1,73.96,"['Math', 'Science', 'Reading']",48.78
+s95,p1,84.25,"['Memory', 'Reading']",56.71
+s96,p2,84.49,['Logic'],28.56
+s97,p1,68.62,"['Reading', 'Logic']",52.44
+s98,p6,52.84,"['Strategy', 'Memory', 'Logic']",10.07
+s99,p8,63.86,"['Memory', 'Reading']",29.53
+s100,p6,56.51,"['Reading', 'Math', 'Science']",19.99

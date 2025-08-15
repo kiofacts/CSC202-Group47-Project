@@ -1,0 +1,49 @@
+🎓 EDUCATIONAL GAME PERFORMANCE REPORT
+==================================================
+Generated: 2025-07-31 20:04:02
+
+👥 Total Players: 3
+🎮 Total Sessions: 3
+🧠 Total Possible Skills: 9
+
+📈 Score Summary
+-------------------------
+Player p1: 85.00
+Player p2: 72.00
+Player p3: 91.00
+
+🏆 Top Performers
+1. Player p3: 91.00
+2. Player p1: 85.00
+3. Player p2: 72.00
+
+📊 Score Distribution
+0-39: 0 student(s)
+40-59: 0 student(s)
+60-79: 1 student(s)
+80-100: 2 student(s)
+
+🧠 Skill Mastery
+-------------------------
+Math: 2 times
+Reading: 1 times
+Science: 1 times
+Writing: 1 times
+
+🎯 Per-Player Skills:
+Player p1: Math, Reading
+Player p2: Science
+Player p3: Writing, Math
+
+👥 Engagement
+-------------------------
+Total Sessions: 3
+Average Duration: 31.67 mins
+Longest Session: 40.0 mins
+Shortest Session: 25.0 mins
+
+🎯 Difficulty Recommendations
+-------------------------
+Player p1: Increase difficulty
+Player p2: Maintain current level
+Player p3: Increase difficulty

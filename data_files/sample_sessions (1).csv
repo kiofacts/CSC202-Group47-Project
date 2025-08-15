@@ -1,0 +1,4 @@
+session_id,player_id,score,skills_mastered,duration
+s1,p1,85,"[""Math"", ""Reading""]",30
+s2,p2,72,"[""Science""]",25
+s3,p3,91,"[""Math"", ""Writing""]",40

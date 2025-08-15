@@ -1,0 +1,997 @@
+[
+  {
+    "session_id": "s1",
+    "player_id": "p8",
+    "score": 64.66,
+    "skills_mastered": [
+      "Strategy"
+    ],
+    "duration": 23.25
+  },
+  {
+    "session_id": "s2",
+    "player_id": "p9",
+    "score": 76.96,
+    "skills_mastered": [
+      "Reading",
+      "Math",
+      "Science"
+    ],
+    "duration": 35.33
+  },
+  {
+    "session_id": "s3",
+    "player_id": "p7",
+    "score": 82.66,
+    "skills_mastered": [
+      "Reading",
+      "Logic"
+    ],
+    "duration": 21.99
+  },
+  {
+    "session_id": "s4",
+    "player_id": "p7",
+    "score": 89.35,
+    "skills_mastered": [
+      "Strategy",
+      "Logic"
+    ],
+    "duration": 56.98
+  },
+  {
+    "session_id": "s5",
+    "player_id": "p7",
+    "score": 85.25,
+    "skills_mastered": [
+      "Strategy"
+    ],
+    "duration": 12.75
+  },
+  {
+    "session_id": "s6",
+    "player_id": "p9",
+    "score": 69.75,
+    "skills_mastered": [
+      "Math",
+      "Memory"
+    ],
+    "duration": 45.42
+  },
+  {
+    "session_id": "s7",
+    "player_id": "p9",
+    "score": 52.67,
+    "skills_mastered": [
+      "Memory"
+    ],
+    "duration": 57.61
+  },
+  {
+    "session_id": "s8",
+    "player_id": "p2",
+    "score": 81.73,
+    "skills_mastered": [
+      "Strategy",
+      "Memory"
+    ],
+    "duration": 41.94
+  },
+  {
+    "session_id": "s9",
+    "player_id": "p5",
+    "score": 50.53,
+    "skills_mastered": [
+      "Strategy",
+      "Reading",
+      "Science"
+    ],
+    "duration": 10.26
+  },
+  {
+    "session_id": "s10",
+    "player_id": "p10",
+    "score": 51.35,
+    "skills_mastered": [
+      "Reading",
+      "Memory"
+    ],
+    "duration": 44.35
+  },
+  {
+    "session_id": "s11",
+    "player_id": "p6",
+    "score": 78.35,
+    "skills_mastered": [
+      "Logic"
+    ],
+    "duration": 30.78
+  },
+  {
+    "session_id": "s12",
+    "player_id": "p1",
+    "score": 67.04,
+    "skills_mastered": [
+      "Strategy",
+      "Memory",
+      "Math"
+    ],
+    "duration": 11.47
+  },
+  {
+    "session_id": "s13",
+    "player_id": "p2",
+    "score": 100.0,
+    "skills_mastered": [
+      "Reading"
+    ],
+    "duration": 13.63
+  },
+  {
+    "session_id": "s14",
+    "player_id": "p5",
+    "score": 81.42,
+    "skills_mastered": [
+      "Math"
+    ],
+    "duration": 56.84
+  },
+  {
+    "session_id": "s15",
+    "player_id": "p6",
+    "score": 79.93,
+    "skills_mastered": [
+      "Math",
+      "Strategy"
+    ],
+    "duration": 46.55
+  },
+  {
+    "session_id": "s16",
+    "player_id": "p2",
+    "score": 97.59,
+    "skills_mastered": [
+      "Math",
+      "Strategy"
+    ],
+    "duration": 49.28
+  },
+  {
+    "session_id": "s17",
+    "player_id": "p7",
+    "score": 77.94,
+    "skills_mastered": [
+      "Math",
+      "Science"
+    ],
+    "duration": 27.85
+  },
+  {
+    "session_id": "s18",
+    "player_id": "p3",
+    "score": 86.47,
+    "skills_mastered": [
+      "Reading",
+      "Math"
+    ],
+    "duration": 34.31
+  },
+  {
+    "session_id": "s19",
+    "player_id": "p9",
+    "score": 98.17,
+    "skills_mastered": [
+      "Math"
+    ],
+    "duration": 17.28
+  },
+  {
+    "session_id": "s20",
+    "player_id": "p10",
+    "score": 73.37,
+    "skills_mastered": [
+      "Memory",
+      "Math"
+    ],
+    "duration": 17.21
+  },
+  {
+    "session_id": "s21",
+    "player_id": "p2",
+    "score": 60.59,
+    "skills_mastered": [
+      "Science"
+    ],
+    "duration": 51.94
+  },
+  {
+    "session_id": "s22",
+    "player_id": "p9",
+    "score": 78.51,
+    "skills_mastered": [
+      "Strategy",
+      "Reading",
+      "Math"
+    ],
+    "duration": 11.0
+  },
+  {
+    "session_id": "s23",
+    "player_id": "p6",
+    "score": 53.48,
+    "skills_mastered": [
+      "Math",
+      "Science",
+      "Logic"
+    ],
+    "duration": 51.62
+  },
+  {
+    "session_id": "s24",
+    "player_id": "p7",
+    "score": 93.35,
+    "skills_mastered": [
+      "Math"
+    ],
+    "duration": 55.71
+  },
+  {
+    "session_id": "s25",
+    "player_id": "p1",
+    "score": 50.41,
+    "skills_mastered": [
+      "Strategy",
+      "Science"
+    ],
+    "duration": 52.46
+  },
+  {
+    "session_id": "s26",
+    "player_id": "p5",
+    "score": 76.56,
+    "skills_mastered": [
+      "Reading",
+      "Science"
+    ],
+    "duration": 19.61
+  },
+  {
+    "session_id": "s27",
+    "player_id": "p9",
+    "score": 71.08,
+    "skills_mastered": [
+      "Memory",
+      "Strategy"
+    ],
+    "duration": 16.05
+  },
+  {
+    "session_id": "s28",
+    "player_id": "p7",
+    "score": 61.08,
+    "skills_mastered": [
+      "Math",
+      "Reading"
+    ],
+    "duration": 37.09
+  },
+  {
+    "session_id": "s29",
+    "player_id": "p2",
+    "score": 81.91,
+    "skills_mastered": [
+      "Memory",
+      "Math"
+    ],
+    "duration": 30.84
+  },
+  {
+    "session_id": "s30",
+    "player_id": "p8",
+    "score": 90.95,
+    "skills_mastered": [
+      "Math",
+      "Reading"
+    ],
+    "duration": 36.72
+  },
+  {
+    "session_id": "s31",
+    "player_id": "p10",
+    "score": 98.49,
+    "skills_mastered": [
+      "Logic",
+      "Math"
+    ],
+    "duration": 22.88
+  },
+  {
+    "session_id": "s32",
+    "player_id": "p4",
+    "score": 94.94,
+    "skills_mastered": [
+      "Logic"
+    ],
+    "duration": 10.76
+  },
+  {
+    "session_id": "s33",
+    "player_id": "p7",
+    "score": 56.66,
+    "skills_mastered": [
+      "Science",
+      "Memory",
+      "Strategy"
+    ],
+    "duration": 44.1
+  },
+  {
+    "session_id": "s34",
+    "player_id": "p8",
+    "score": 59.11,
+    "skills_mastered": [
+      "Math"
+    ],
+    "duration": 39.02
+  },
+  {
+    "session_id": "s35",
+    "player_id": "p8",
+    "score": 67.52,
+    "skills_mastered": [
+      "Reading"
+    ],
+    "duration": 28.65
+  },
+  {
+    "session_id": "s36",
+    "player_id": "p3",
+    "score": 93.64,
+    "skills_mastered": [
+      "Strategy"
+    ],
+    "duration": 12.7
+  },
+  {
+    "session_id": "s37",
+    "player_id": "p7",
+    "score": 85.86,
+    "skills_mastered": [
+      "Reading",
+      "Logic"
+    ],
+    "duration": 54.09
+  },
+  {
+    "session_id": "s38",
+    "player_id": "p7",
+    "score": 97.34,
+    "skills_mastered": [
+      "Strategy"
+    ],
+    "duration": 16.77
+  },
+  {
+    "session_id": "s39",
+    "player_id": "p1",
+    "score": 96.3,
+    "skills_mastered": [
+      "Math",
+      "Science",
+      "Memory"
+    ],
+    "duration": 30.52
+  },
+  {
+    "session_id": "s40",
+    "player_id": "p3",
+    "score": 80.89,
+    "skills_mastered": [
+      "Strategy"
+    ],
+    "duration": 10.51
+  },
+  {
+    "session_id": "s41",
+    "player_id": "p5",
+    "score": 60.43,
+    "skills_mastered": [
+      "Science",
+      "Memory"
+    ],
+    "duration": 55.64
+  },
+  {
+    "session_id": "s42",
+    "player_id": "p8",
+    "score": 69.71,
+    "skills_mastered": [
+      "Science",
+      "Math",
+      "Reading"
+    ],
+    "duration": 39.53
+  },
+  {
+    "session_id": "s43",
+    "player_id": "p5",
+    "score": 61.82,
+    "skills_mastered": [
+      "Science"
+    ],
+    "duration": 47.93
+  },
+  {
+    "session_id": "s44",
+    "player_id": "p3",
+    "score": 53.64,
+    "skills_mastered": [
+      "Logic",
+      "Reading",
+      "Strategy"
+    ],
+    "duration": 40.84
+  },
+  {
+    "session_id": "s45",
+    "player_id": "p2",
+    "score": 74.47,
+    "skills_mastered": [
+      "Science",
+      "Reading",
+      "Logic"
+    ],
+    "duration": 28.22
+  },
+  {
+    "session_id": "s46",
+    "player_id": "p2",
+    "score": 78.91,
+    "skills_mastered": [
+      "Strategy"
+    ],
+    "duration": 41.8
+  },
+  {
+    "session_id": "s47",
+    "player_id": "p2",
+    "score": 89.03,
+    "skills_mastered": [
+      "Reading"
+    ],
+    "duration": 13.38
+  },
+  {
+    "session_id": "s48",
+    "player_id": "p7",
+    "score": 59.87,
+    "skills_mastered": [
+      "Science",
+      "Logic",
+      "Math"
+    ],
+    "duration": 35.08
+  },
+  {
+    "session_id": "s49",
+    "player_id": "p6",
+    "score": 68.39,
+    "skills_mastered": [
+      "Math",
+      "Strategy",
+      "Science"
+    ],
+    "duration": 31.38
+  },
+  {
+    "session_id": "s50",
+    "player_id": "p7",
+    "score": 74.32,
+    "skills_mastered": [
+      "Science",
+      "Logic",
+      "Reading"
+    ],
+    "duration": 42.62
+  },
+  {
+    "session_id": "s51",
+    "player_id": "p6",
+    "score": 58.99,
+    "skills_mastered": [
+      "Math"
+    ],
+    "duration": 10.99
+  },
+  {
+    "session_id": "s52",
+    "player_id": "p2",
+    "score": 77.8,
+    "skills_mastered": [
+      "Logic"
+    ],
+    "duration": 39.54
+  },
+  {
+    "session_id": "s53",
+    "player_id": "p5",
+    "score": 82.61,
+    "skills_mastered": [
+      "Logic",
+      "Strategy"
+    ],
+    "duration": 47.41
+  },
+  {
+    "session_id": "s54",
+    "player_id": "p10",
+    "score": 88.02,
+    "skills_mastered": [
+      "Memory"
+    ],
+    "duration": 17.36
+  },
+  {
+    "session_id": "s55",
+    "player_id": "p4",
+    "score": 51.45,
+    "skills_mastered": [
+      "Reading"
+    ],
+    "duration": 24.57
+  },
+  {
+    "session_id": "s56",
+    "player_id": "p10",
+    "score": 77.17,
+    "skills_mastered": [
+      "Math",
+      "Science"
+    ],
+    "duration": 35.58
+  },
+  {
+    "session_id": "s57",
+    "player_id": "p2",
+    "score": 76.89,
+    "skills_mastered": [
+      "Reading",
+      "Memory",
+      "Math"
+    ],
+    "duration": 16.37
+  },
+  {
+    "session_id": "s58",
+    "player_id": "p1",
+    "score": 74.13,
+    "skills_mastered": [
+      "Memory"
+    ],
+    "duration": 32.44
+  },
+  {
+    "session_id": "s59",
+    "player_id": "p6",
+    "score": 79.31,
+    "skills_mastered": [
+      "Logic",
+      "Strategy",
+      "Math"
+    ],
+    "duration": 34.41
+  },
+  {
+    "session_id": "s60",
+    "player_id": "p1",
+    "score": 88.36,
+    "skills_mastered": [
+      "Memory"
+    ],
+    "duration": 28.43
+  },
+  {
+    "session_id": "s61",
+    "player_id": "p3",
+    "score": 99.59,
+    "skills_mastered": [
+      "Reading",
+      "Science"
+    ],
+    "duration": 57.22
+  },
+  {
+    "session_id": "s62",
+    "player_id": "p3",
+    "score": 95.8,
+    "skills_mastered": [
+      "Strategy"
+    ],
+    "duration": 16.32
+  },
+  {
+    "session_id": "s63",
+    "player_id": "p7",
+    "score": 75.23,
+    "skills_mastered": [
+      "Science",
+      "Math",
+      "Reading"
+    ],
+    "duration": 40.44
+  },
+  {
+    "session_id": "s64",
+    "player_id": "p5",
+    "score": 65.88,
+    "skills_mastered": [
+      "Science",
+      "Logic"
+    ],
+    "duration": 55.6
+  },
+  {
+    "session_id": "s65",
+    "player_id": "p8",
+    "score": 97.39,
+    "skills_mastered": [
+      "Math",
+      "Memory"
+    ],
+    "duration": 53.89
+  },
+  {
+    "session_id": "s66",
+    "player_id": "p10",
+    "score": 61.32,
+    "skills_mastered": [
+      "Memory",
+      "Reading"
+    ],
+    "duration": 52.79
+  },
+  {
+    "session_id": "s67",
+    "player_id": "p5",
+    "score": 64.64,
+    "skills_mastered": [
+      "Strategy",
+      "Reading",
+      "Logic"
+    ],
+    "duration": 53.72
+  },
+  {
+    "session_id": "s68",
+    "player_id": "p2",
+    "score": 58.47,
+    "skills_mastered": [
+      "Logic",
+      "Memory",
+      "Strategy"
+    ],
+    "duration": 21.55
+  },
+  {
+    "session_id": "s69",
+    "player_id": "p9",
+    "score": 55.89,
+    "skills_mastered": [
+      "Memory",
+      "Logic"
+    ],
+    "duration": 23.06
+  },
+  {
+    "session_id": "s70",
+    "player_id": "p4",
+    "score": 90.49,
+    "skills_mastered": [
+      "Science",
+      "Reading",
+      "Memory"
+    ],
+    "duration": 52.93
+  },
+  {
+    "session_id": "s71",
+    "player_id": "p2",
+    "score": 97.49,
+    "skills_mastered": [
+      "Math"
+    ],
+    "duration": 35.89
+  },
+  {
+    "session_id": "s72",
+    "player_id": "p1",
+    "score": 51.73,
+    "skills_mastered": [
+      "Reading"
+    ],
+    "duration": 14.8
+  },
+  {
+    "session_id": "s73",
+    "player_id": "p9",
+    "score": 73.76,
+    "skills_mastered": [
+      "Logic",
+      "Memory"
+    ],
+    "duration": 38.42
+  },
+  {
+    "session_id": "s74",
+    "player_id": "p3",
+    "score": 83.8,
+    "skills_mastered": [
+      "Science"
+    ],
+    "duration": 26.52
+  },
+  {
+    "session_id": "s75",
+    "player_id": "p5",
+    "score": 83.25,
+    "skills_mastered": [
+      "Reading",
+      "Math",
+      "Strategy"
+    ],
+    "duration": 29.63
+  },
+  {
+    "session_id": "s76",
+    "player_id": "p2",
+    "score": 83.26,
+    "skills_mastered": [
+      "Logic"
+    ],
+    "duration": 40.21
+  },
+  {
+    "session_id": "s77",
+    "player_id": "p5",
+    "score": 61.64,
+    "skills_mastered": [
+      "Memory",
+      "Logic"
+    ],
+    "duration": 51.72
+  },
+  {
+    "session_id": "s78",
+    "player_id": "p4",
+    "score": 67.68,
+    "skills_mastered": [
+      "Logic"
+    ],
+    "duration": 15.71
+  },
+  {
+    "session_id": "s79",
+    "player_id": "p4",
+    "score": 53.66,
+    "skills_mastered": [
+      "Science",
+      "Math",
+      "Logic"
+    ],
+    "duration": 32.18
+  },
+  {
+    "session_id": "s80",
+    "player_id": "p4",
+    "score": 74.09,
+    "skills_mastered": [
+      "Reading",
+      "Logic"
+    ],
+    "duration": 15.48
+  },
+  {
+    "session_id": "s81",
+    "player_id": "p2",
+    "score": 90.38,
+    "skills_mastered": [
+      "Logic",
+      "Memory"
+    ],
+    "duration": 31.66
+  },
+  {
+    "session_id": "s82",
+    "player_id": "p10",
+    "score": 84.58,
+    "skills_mastered": [
+      "Science",
+      "Math",
+      "Logic"
+    ],
+    "duration": 42.82
+  },
+  {
+    "session_id": "s83",
+    "player_id": "p4",
+    "score": 56.87,
+    "skills_mastered": [
+      "Logic",
+      "Memory",
+      "Reading"
+    ],
+    "duration": 51.18
+  },
+  {
+    "session_id": "s84",
+    "player_id": "p10",
+    "score": 74.06,
+    "skills_mastered": [
+      "Strategy"
+    ],
+    "duration": 29.26
+  },
+  {
+    "session_id": "s85",
+    "player_id": "p9",
+    "score": 71.22,
+    "skills_mastered": [
+      "Memory"
+    ],
+    "duration": 45.32
+  },
+  {
+    "session_id": "s86",
+    "player_id": "p8",
+    "score": 93.91,
+    "skills_mastered": [
+      "Reading",
+      "Math"
+    ],
+    "duration": 34.04
+  },
+  {
+    "session_id": "s87",
+    "player_id": "p9",
+    "score": 77.78,
+    "skills_mastered": [
+      "Logic",
+      "Memory",
+      "Strategy"
+    ],
+    "duration": 14.5
+  },
+  {
+    "session_id": "s88",
+    "player_id": "p9",
+    "score": 99.64,
+    "skills_mastered": [
+      "Memory",
+      "Science",
+      "Strategy"
+    ],
+    "duration": 34.74
+  },
+  {
+    "session_id": "s89",
+    "player_id": "p5",
+    "score": 86.17,
+    "skills_mastered": [
+      "Logic"
+    ],
+    "duration": 42.58
+  },
+  {
+    "session_id": "s90",
+    "player_id": "p2",
+    "score": 68.26,
+    "skills_mastered": [
+      "Logic",
+      "Reading",
+      "Memory"
+    ],
+    "duration": 19.74
+  },
+  {
+    "session_id": "s91",
+    "player_id": "p1",
+    "score": 74.08,
+    "skills_mastered": [
+      "Reading"
+    ],
+    "duration": 29.89
+  },
+  {
+    "session_id": "s92",
+    "player_id": "p9",
+    "score": 74.07,
+    "skills_mastered": [
+      "Strategy",
+      "Math"
+    ],
+    "duration": 55.42
+  },
+  {
+    "session_id": "s93",
+    "player_id": "p8",
+    "score": 57.17,
+    "skills_mastered": [
+      "Math",
+      "Memory",
+      "Reading"
+    ],
+    "duration": 54.74
+  },
+  {
+    "session_id": "s94",
+    "player_id": "p1",
+    "score": 73.96,
+    "skills_mastered": [
+      "Math",
+      "Science",
+      "Reading"
+    ],
+    "duration": 48.78
+  },
+  {
+    "session_id": "s95",
+    "player_id": "p1",
+    "score": 84.25,
+    "skills_mastered": [
+      "Memory",
+      "Reading"
+    ],
+    "duration": 56.71
+  },
+  {
+    "session_id": "s96",
+    "player_id": "p2",
+    "score": 84.49,
+    "skills_mastered": [
+      "Logic"
+    ],
+    "duration": 28.56
+  },
+  {
+    "session_id": "s97",
+    "player_id": "p1",
+    "score": 68.62,
+    "skills_mastered": [
+      "Reading",
+      "Logic"
+    ],
+    "duration": 52.44
+  },
+  {
+    "session_id": "s98",
+    "player_id": "p6",
+    "score": 52.84,
+    "skills_mastered": [
+      "Strategy",
+      "Memory",
+      "Logic"
+    ],
+    "duration": 10.07
+  },
+  {
+    "session_id": "s99",
+    "player_id": "p8",
+    "score": 63.86,
+    "skills_mastered": [
+      "Memory",
+      "Reading"
+    ],
+    "duration": 29.53
+  },
+  {
+    "session_id": "s100",
+    "player_id": "p6",
+    "score": 56.51,
+    "skills_mastered": [
+      "Reading",
+      "Math",
+      "Science"
+    ],
+    "duration": 19.99
+  }
+]

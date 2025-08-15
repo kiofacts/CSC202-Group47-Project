@@ -1,0 +1,71 @@
+🎓 EDUCATIONAL GAME PERFORMANCE REPORT
+==================================================
+Generated: 2025-08-15 19:41:23
+
+👥 Total Players: 10
+🎮 Total Sessions: 100
+🧠 Total Possible Skills: 9
+
+📈 Score Summary
+-------------------------
+Player p8: 73.81
+Player p9: 74.96
+Player p7: 78.24
+Player p2: 81.33
+Player p5: 70.45
+Player p10: 76.05
+Player p6: 65.97
+Player p1: 72.89
+Player p3: 84.83
+Player p4: 69.88
+
+🏆 Top Performers
+1. Player p3: 84.83
+2. Player p2: 81.33
+3. Player p7: 78.24
+
+📊 Score Distribution
+0-39: 0 student(s)
+40-59: 19 student(s)
+60-79: 43 student(s)
+80-100: 38 student(s)
+
+🧠 Skill Mastery
+-------------------------
+Math: 37 times
+Reading: 37 times
+Logic: 33 times
+Memory: 32 times
+Strategy: 29 times
+
+🎯 Per-Player Skills:
+Player p8: Math, Strategy, Reading, Memory, Science
+Player p9: Math, Strategy, Reading, Memory, Science, Logic
+Player p7: Math, Strategy, Reading, Memory, Science, Logic
+Player p2: Math, Strategy, Reading, Memory, Science, Logic
+Player p5: Math, Strategy, Reading, Memory, Science, Logic
+Player p10: Math, Strategy, Reading, Memory, Science, Logic
+Player p6: Math, Strategy, Reading, Memory, Science, Logic
+Player p1: Math, Strategy, Reading, Memory, Science, Logic
+Player p3: Math, Strategy, Reading, Science, Logic
+Player p4: Math, Reading, Memory, Science, Logic
+
+👥 Engagement
+-------------------------
+Total Sessions: 100
+Average Duration: 34.12 mins
+Longest Session: 57.61 mins
+Shortest Session: 10.07 mins
+
+🎯 Difficulty Recommendations
+-------------------------
+Player p8: Maintain current level
+Player p9: Maintain current level
+Player p7: Maintain current level
+Player p2: Increase difficulty
+Player p5: Maintain current level
+Player p10: Maintain current level
+Player p6: Maintain current level
+Player p1: Maintain current level
+Player p3: Increase difficulty
+Player p4: Maintain current level
